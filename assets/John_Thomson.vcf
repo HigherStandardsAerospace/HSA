@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Thomson;John;;;
+FN:John Thomson
+ORG:Higher Standards Aerospace
+TITLE:Director of Quality Assurance
+EMAIL;TYPE=INTERNET,WORK:johnt@hsaero.com
+TEL;TYPE=WORK:+19547767555
+URL:https://hsaero.com/
+END:VCARD

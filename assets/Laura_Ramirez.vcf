@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Ramirez;Laura;;;
+FN:Laura Ramirez
+ORG:Higher Standards Aerospace
+TITLE:Customer Service Representative
+EMAIL;TYPE=INTERNET,WORK:laurar@hsaero.com
+TEL;TYPE=WORK:+19547767555
+URL:https://hsaero.com/
+END:VCARD
